@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: #111;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+
+.card {
+  height: 330px;
+  width: 280px;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.group div:first-child {
+  width: 100%;
+}
+
+.card .top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.top img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid #dadada;
+  padding: 2px;
+}
+
+.top button {
+  display: flex;
+  align-items: center;
+  border: 1px solid #f3f2f2;
+  color: #dada;
+  padding: 5px 8px;
+  font-size: 13px;
+  border-radius: 4px;
+  gap: 3px;
+  background-color: transparent;
+}
+
+.center h3 {
+  font-size: 17px;
+  font-weight: 500;
+}
+.center h3 span{
+  font-size: 8px;
+  font-weight:400;
+  color: #8b8b8b;
+}
+.center h2{
+  font-size: 20px;
+}
+.center .tag {
+  display: flex;
+  gap: 5px;
+}
+.center .tag h4 {
+  font-size: 12px;
+  background-color: #dadada;
+  color: #111;
+  font-weight: 500;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+.bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1.5px solid #cecdcdb1;
+  padding-top: 15px;
+}
+.bottom button {
+  background-color: black;
+  color: white;
+  font-weight: 500;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+.bottom h3{
+  font-size: 18px;
+  font-weight: 600;
+}
+.bottom p{
+  font-size: 10px;
+  color:#8b8b8b;
+}
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .center h2 {
+    font-size: 18px;
+  }
+
+  .center h3 {
+    font-size: 15px;
+  }
+
+  .bottom h3 {
+    font-size: 16px;
+  }
+
+  .bottom p {
+    font-size: 11px;
+  }
+
+  .top img {
+    height: 35px;
+    width: 35px;
+  }
+}
